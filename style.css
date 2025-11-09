@@ -1,0 +1,68 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.game {
+  background: #fff;
+  padding: 20px;
+  width: 400px;
+  text-align: center;
+  border-radius: 6px;
+}
+h1 {
+  margin-bottom: 15px;
+  font-size: 24px;
+}
+.message,
+.control,
+.upcoming-words,
+.finish {
+  margin-bottom: 10px;
+}
+.start {
+  padding: 10px 15px;
+  background: #2196f3;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.the-word {
+  font-size: 36px;
+  font-weight: bold;
+  margin: 15px 0;
+}
+.input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #2196f3;
+  border-radius: 4px;
+  text-align: center;
+  margin-bottom: 10px;
+}
+.upcoming-words div {
+  display: inline-block;
+  margin: 2px;
+  padding: 4px 6px;
+  background: #2196f3;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 12px;
+}
+.finish .good {
+  color: green;
+  font-weight: bold;
+}
+.finish .bad {
+  color: red;
+  font-weight: bold;
+}

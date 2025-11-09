@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Typing Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game">
+      <h1>Typing Game</h1>
+      <div class="message">
+        Level: <span class="lvl"></span> | Time: <span class="seconds"></span>s
+      </div>
+      <button class="start">Start</button>
+      <div class="the-word"></div>
+      <input type="text" class="input" autocomplete="off" />
+      <div class="upcoming-words"></div>
+      <div class="control">
+        <div>Time Left: <span class="time-left"></span>s</div>
+        <div>
+          Score: <span class="score">0</span> / <span class="total"></span>
+        </div>
+      </div>
+      <div class="finish"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
